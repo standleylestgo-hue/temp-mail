@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Temp Mail Viewer</title>
+</head>
+<body>
+
+<h2>Inbox Mailto.plus</h2>
+
+<input type="text" id="wyxes" placeholder="wyxes@mailto.plus">
+<button onclick="checkInbox()">Check Inbox</button>
+
+<div id="result"></div>
+
+<script>
+function checkInbox(){
+  let email = document.getElementById("wyxes").value;
+  document.getElementById("result").innerHTML =
+  "Checking inbox for: " + wyxes;
+}
+</script>
+
+</body>
+</html>
